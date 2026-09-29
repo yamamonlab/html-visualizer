@@ -2,9 +2,14 @@
 
 All notable changes to HTML Visualizer (formerly Cognitive View) will be documented here.
 
-The Skill uses semantic versioning with `html-visualizer-vX.Y.Z` Git tags (`cognitive-view-vX.Y.Z` before the rename) as the version source of truth. Release notes for tagged versions are in `RELEASE_NOTES/`.
+The Skill uses semantic versioning with `vX.Y.Z` Git tags (`html-visualizer-vX.Y.Z` and, before the rename, `cognitive-view-vX.Y.Z` in the former monorepo `yamamonlab/biz-terrace-ai-skills`) as the version source of truth. Release notes for tagged versions are in `RELEASE_NOTES/`.
 
-## Unreleased — intended as `html-visualizer-v2.0.0` (breaking)
+## Unreleased — intended as `v2.0.0` (breaking)
+
+### Moved (2026-09-29)
+
+- Moved from `yamamonlab/biz-terrace-ai-skills` (`skills/html-visualizer/`) to its own repository, `yamamonlab/html-visualizer`, with history. The Skill files are unchanged. Commands now run from the repository root (`node scripts/validate.mjs`).
+- The README now opens with a two-line usage and tells an assistant that only has the repository link which three files to read.
 
 Status: see the bottom of this entry (VALIDATED / EVALUATED).
 

@@ -1,8 +1,8 @@
 {
   "skill": "html-visualizer",
   "canonical": true,
-  "canonical_repository": "yamamonlab/biz-terrace-ai-skills",
-  "canonical_path": "skills/html-visualizer",
+  "canonical_repository": "yamamonlab/html-visualizer",
+  "canonical_path": ".",
   "canonical_since": "cognitive-view-v1.0.0",
   "author": "Itsuki Yamakado (yamamonlab)",
   "community": "Biz-Terrace.ai",
@@ -23,7 +23,7 @@
   ],
   "release_policy": {
     "version_source": "git tag",
-    "tag_pattern": "html-visualizer-vX.Y.Z",
+    "tag_pattern": "vX.Y.Z",
     "validated": "deterministic checks passed",
     "evaluated": "representative model-output comparison completed"
   },
@@ -34,5 +34,12 @@
       "until": "2026-09-27",
       "note": "Renamed to html-visualizer. Tags cognitive-view-v1.0.0 and commits up to 8e8d001 keep the old path skills/cognitive-view/."
     }
-  ]
+  ],
+  "moved_from": {
+    "repository": "yamamonlab/biz-terrace-ai-skills",
+    "path": "skills/html-visualizer",
+    "last_commit": "92510937954c75699bdd2ec185dc7b6d27496d05",
+    "moved_on": "2026-09-29",
+    "note": "Split with git subtree so the history of skills/html-visualizer is kept. Earlier tags (cognitive-view-v1.0.0) stay in the former repository."
+  }
 }

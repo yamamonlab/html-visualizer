@@ -8,7 +8,7 @@ Security fixes are applied to the latest released major version. Older versions 
 
 ## Reporting a vulnerability
 
-Please use GitHub's private security advisory mechanism for the public `yamamonlab/biz-terrace-ai-skills` repository rather than opening a public issue for an unpatched vulnerability.
+Please use GitHub's private security advisory mechanism for the public `yamamonlab/html-visualizer` repository rather than opening a public issue for an unpatched vulnerability.
 
 Include:
 

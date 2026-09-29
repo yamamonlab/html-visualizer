@@ -1,6 +1,6 @@
 # Releasing HTML Visualizer
 
-This Skill lives in the `biz-terrace-ai-skills` monorepo. Tags prefixed with `html-visualizer-` are the only semantic version source of truth for HTML Visualizer.
+This repository contains only HTML Visualizer. Tags `vX.Y.Z` are the only semantic version source of truth. (Until 2026-09-29 the Skill lived in `yamamonlab/biz-terrace-ai-skills` under `skills/html-visualizer/` with `html-visualizer-vX.Y.Z` tags.)
 
 ## Release states
 
@@ -20,13 +20,13 @@ Use semantic versioning:
 ## Release procedure
 
 1. Merge changes to `main` through a pull request.
-2. Confirm `node skills/html-visualizer/scripts/validate.mjs` passes in CI.
+2. Confirm `node scripts/validate.mjs` passes in CI.
 3. For behavior changes, run representative model-output evaluation and record the result.
 4. Update `CHANGELOG.md`.
-5. Create an annotated release tag such as `html-visualizer-v1.0.0`.
+5. Create an annotated release tag such as `v2.0.0`.
 6. Publish release notes that distinguish deterministic validation from model evaluation.
 7. Downstream consumers should pin a tag or commit rather than following `main` in production or event materials.
 
 ## Event usage
 
-Events and workshops should reference an immutable `html-visualizer-vX.Y.Z` tag or commit SHA, not `main`. This keeps slides, expected outputs, and participant instructions reproducible even while development continues.
+Participant-facing links point to the repository top (`https://github.com/yamamonlab/html-visualizer`), so people always get the latest version. Record what an event actually used with an annotated tag such as `bizterrace-2026-09-29`, and cite that tag only where reproducibility matters (expected outputs, evaluation records).
