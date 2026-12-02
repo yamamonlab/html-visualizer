@@ -34,8 +34,8 @@ Do not mark a change **EVALUATED** unless a model-output comparison was actually
 - Never put example content (names, numbers, sentences) into `references/components.md` or `SKILL.md`; models copy it.
 - Do not weaken information-retention or source-grounding rules to make outputs look cleaner.
 - Preserve attribution for material derived from third-party projects.
-- Do not push directly to `main`; propose changes in a small pull request that states the purpose and validation performed.
-- If GitHub Actions is unavailable, local or container checks are supporting evidence only. State any checks that did not run; they do not replace review or a maintainer's merge decision.
+- Propose changes in a small pull request that states the purpose and validation performed.
+- Use local or container checks as supporting evidence only when GitHub Actions cannot start because of a usage limit or similar pre-run condition. Fix a completed check that fails, and keep the decision pending while a check is waiting or its result is unknown. Record the validated head and base, results, and remaining checks in the pull request; none replace review or this repository's maintainer merge decision.
 
 ## Examples and fixtures
 
