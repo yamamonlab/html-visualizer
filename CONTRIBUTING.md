@@ -34,6 +34,8 @@ Do not mark a change **EVALUATED** unless a model-output comparison was actually
 - Never put example content (names, numbers, sentences) into `references/components.md` or `SKILL.md`; models copy it.
 - Do not weaken information-retention or source-grounding rules to make outputs look cleaner.
 - Preserve attribution for material derived from third-party projects.
+- Propose changes in a small pull request that states the purpose and validation performed.
+- Use trusted Docker checks as a substitute only when GitHub confirms that a billing or usage limit stopped the check before its first step. Fix checks that ran and failed. Hold the decision while a check is pending or its status is unclear. Record the validated head and base, completed checks, and remaining checks in the pull request. This repository's release owner decides whether to publish.
 
 ## Examples and fixtures
 
