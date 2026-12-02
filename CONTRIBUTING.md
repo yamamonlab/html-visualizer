@@ -34,6 +34,8 @@ Do not mark a change **EVALUATED** unless a model-output comparison was actually
 - Never put example content (names, numbers, sentences) into `references/components.md` or `SKILL.md`; models copy it.
 - Do not weaken information-retention or source-grounding rules to make outputs look cleaner.
 - Preserve attribution for material derived from third-party projects.
+- Do not push directly to `main`; propose changes in a small pull request that states the purpose and validation performed.
+- If GitHub Actions is unavailable, local or container checks are supporting evidence only. State any checks that did not run; they do not replace review or a maintainer's merge decision.
 
 ## Examples and fixtures
 
